@@ -3,6 +3,25 @@ entries:
   rusty-valkey-forward-auth:
   - apiVersion: v2
     appVersion: 0.2.1
+    created: "2026-12-07T10:50:52.286125696Z"
+    dependencies:
+    - name: valkey
+      repository: https://valkey.io/valkey-helm/
+      version: 0.9.3
+    description: Helm chart for deploying the Rusty Valkey Forward Auth service.
+    digest: a8f19ea7b6896e5b43b553b7419e1b244951637cedaf2327e880bfba1857634a
+    keywords:
+    - valkey
+    - oauth2
+    - forward-auth
+    - rust
+    name: rusty-valkey-forward-auth
+    type: application
+    urls:
+    - https://github.com/SINTEF/rusty-valkey-forward-auth/releases/download/rusty-valkey-forward-auth-0.2.2/rusty-valkey-forward-auth-0.2.2.tgz
+    version: 0.2.2
+  - apiVersion: v2
+    appVersion: 0.2.1
     created: "2026-11-11T10:34:12.67864804Z"
     dependencies:
     - name: valkey
@@ -96,4 +115,4 @@ entries:
     urls:
     - https://github.com/SINTEF/rusty-valkey-forward-auth/releases/download/rusty-valkey-forward-auth-0.1.0/rusty-valkey-forward-auth-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-11T10:34:12.678669985Z"
+generated: "2026-12-07T10:50:52.286141024Z"
